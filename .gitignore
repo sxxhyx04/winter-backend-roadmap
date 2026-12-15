@@ -1,0 +1,29 @@
+# IntelliJ / Eclipse / VS Code
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Build
+out/
+bin/
+build/
+target/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Compiled
+*.class
+*.jar
+*.war
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+application-secret.yml
