@@ -22,20 +22,20 @@ gantt
     dateFormat  YYYY-MM-DD
     title Winter Backend Roadmap
     section Phase 1 · Java
-    Java 심화           :p1, 2026-12-22, 3w
+    Java 심화           :p1, 2026-12-15, 2026-12-22
     section Phase 2 · Spring
-    Spring Core / Boot  :p2, after p1, 2w
-    JPA / REST API      :p3, after p2, 2w
+    Spring Core / Boot  :p2, 2026-12-22, 2026-12-26
+    JPA / REST API      :p3, 2026-12-26, 2026-12-29
     section Phase 3 · Project
-    기획 · 설계          :p4, after p3, 1w
-    개발 · 배포          :p5, after p4, 3w
+    기획 · 설계          :p4, 2026-12-29, 2027-01-05
+    개발 · 배포          :p5, 2027-01-05, 2027-02-10
 ```
 
 | Phase | 기간 | 주제 | 결과물 | 진행 |
 |---|---|---|---|---|
-| 1 | 1 ~ 3주 | Java 심화 (OOP, 컬렉션, 스트림, 예외, 스레드) | [01-java](./01-java) 정리 노트 + 실습 코드 | ⬜ |
-| 2 | 4 ~ 7주 | Spring Core, Spring Boot, JPA, REST API | [02-spring](./02-spring) 실습 프로젝트 | ⬜ |
-| 3 | 8 ~ 11주 | 개인 프로젝트 기획 → 개발 → 배포 | [03-project](./03-project) 설계 문서 + 서비스 | ⬜ |
+| 1 | 12/15 ~ 12/22 | Java 심화 (OOP, 컬렉션, 스트림, 예외, 스레드) | [01-java](./01-java) 정리 노트 + 실습 코드 | ⬜ |
+| 2 | 12/22 ~ 12/29 | Spring Core, Spring Boot, JPA, REST API | [02-spring](./02-spring) 실습 프로젝트 | ⬜ |
+| 3 | 12/29 ~ 2/10 | 개인 프로젝트 기획 → 개발 → 배포 | [03-project](./03-project) 설계 문서 + 서비스 | ⬜ |
 
 > ⬜ 예정 · 🟨 진행 중 · ✅ 완료
 

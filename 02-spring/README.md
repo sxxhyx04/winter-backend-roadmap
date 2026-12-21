@@ -1,4 +1,4 @@
-# Phase 2 · Spring (4 ~ 7주차)
+# Phase 2 · Spring (12/22 ~ 12/29)
 
 Servlet/JSP로 직접 만들었던 MVC를 Spring이 어떻게 대신해 주는지 이해하고, REST API 서버를 만듭니다.
 
