@@ -67,6 +67,6 @@ winter-backend-roadmap
 
 ## 🧑‍💻 About
 
-- 🎓 (소속 · 학년을 직접 적어 주세요)
+- 🎓 (호서대학교 : 26.12월 기준 2학년 겨울방학)
 - 관심 분야: 백엔드 (Java · Spring)
 - 학기 중 경험: Java 기초, Servlet/JSP, MVC 패턴, JDBC, 자료구조·알고리즘
